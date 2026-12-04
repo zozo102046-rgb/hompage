@@ -1,0 +1,8 @@
+{
+  "name": "Remix 권미 소개 페이지",
+  "description": "항상 긍정적인 마음으로 배우고 도전하는 권미의 한 장짜리 자기소개 페이지입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

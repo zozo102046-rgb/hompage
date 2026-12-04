@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    --font-serif: "Gowun Batang", Georgia, serif;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    background-color: #ee7029;
+    color: #23140d;
+    -webkit-font-smoothing: antialiased;
+    word-break: keep-all;
+  }
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+.hermes-backdrop {
+  background-color: #ee7029;
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(255, 198, 148, 0.28) 0%, rgba(238, 112, 41, 0) 58%),
+    repeating-linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.055) 0px,
+      rgba(255, 255, 255, 0.055) 1px,
+      transparent 1px,
+      transparent 10px
+    ),
+    repeating-linear-gradient(
+      45deg,
+      rgba(59, 35, 23, 0.045) 0px,
+      rgba(59, 35, 23, 0.045) 1px,
+      transparent 1px,
+      transparent 10px
+    );
+}
